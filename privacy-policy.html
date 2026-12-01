@@ -45,7 +45,7 @@
 <body>
 
 <h1>HomLyst Privacy Notice</h1>
-<p><em>See also: <a href="terms-of-service.html">HomLyst Terms of Service</a> · Last updated: 3 November 2026</em></p>
+<p><em>See also: <a href="terms-of-service.html">HomLyst Terms of Service</a> · Last updated: 1 December 2026</em></p>
 
 <h2>1. What we collect, and why</h2>
 <table>
@@ -55,6 +55,8 @@
 <tr><td>Phone number (optional, you type it in)</td><td>Lets another HomLyst user send you a list, or invite you to a Family Space, by typing your number</td><td>Our server — <strong>never in readable form</strong> (see §3)</td></tr>
 <tr><td>Photos (optional, you pick or take them): your profile photo, a Family Space photo, and photos you post in Family Space chat, Moments, To Buy or the Recipe Book</td><td>Lets your household recognize you and your Family Space, and share pictures with each other</td><td>Resized and compressed, then stored in Cloudflare R2 object storage. Visible only to the people you share with (for Family Space photos, members of that Family Space). Deleted from storage when you remove the photo or the post</td></tr>
 <tr><td>Family Space / Trip Chat messages and item activity</td><td>Lets household members coordinate a shared list in real time</td><td>Our server, visible to other members of that Family Space</td></tr>
+<tr><td>Precise location on a Family Trip (only when you tap "Find us" or "I'm here" on a trip, and only while you use the app)</td><td>Shows the people on that trip where you are, so the family can find each other</td><td>Our server, visible only to the members of that trip. Only your latest spot is kept; it is deleted when you stop sharing, and about a day after the trip ends. Never collected in the background.</td></tr>
+<tr><td>Family Trip photos, tickets, day pages and expenses you add</td><td>The trip plan and Trip Book for the people on the trip</td><td>Our server and our photo storage, visible to the members of that Family Space. If a member makes a photo link, anyone with that link can see and download the trip's photos until it expires (30 days) or a member switches it off.</td></tr>
 <tr><td>Approximate location (only when you use "Nearby Shops," permission requested each time)</td><td>Finds nearby stores for the categories in your list</td><td>Sent to our server for that search and to Google Places/Routes to look up stores; not stored linked to your device or identity — only a coarse, rounded location bucket is cached to speed up repeat searches near the same area</td></tr>
 <tr><td>Phone numbers in your contacts (optional, only when you tap "Who's on HomLyst?" and allow contacts access)</td><td>Shows which of your contacts already use HomLyst, so you can share lists with them or invite the rest</td><td>Sent to our server over an encrypted connection only to check for matches against registered users; <strong>not stored</strong> and not logged — only the matches are shown back to you. Never shared with anyone else</td></tr>
 <tr><td>Push notification token (FCM for Android, APNs for iOS)</td><td>Delivers "someone shared a list with you" and Family Space notifications</td><td>Our server, and Google/Apple's push infrastructure</td></tr>
@@ -67,7 +69,7 @@
 <tr><td>Advertising data (Google AdMob)</td><td>Shows ads that support free use of the app</td><td>Google, per <a href="https://policies.google.com/technologies/ads">Google's own ad privacy disclosures</a> — HomLyst does not receive or store this data itself</td></tr>
 </table>
 
-<p>We do <strong>not</strong> collect: any health or fitness data other than the daily step total described above, your contacts list for any purpose other than the one-time "Who's on HomLyst?" match described above (the numbers are compared and discarded, never saved), precise/background location (only an approximate, one-time location when you actively use "Nearby Shops"), payment card or bank details, or anyone else's phone number besides the one you explicitly type in or pick to invite.</p>
+<p>We do <strong>not</strong> collect: any health or fitness data other than the daily step total described above, your contacts list for any purpose other than the one-time "Who's on HomLyst?" match described above (the numbers are compared and discarded, never saved), background location, or precise location outside a Family Trip (an approximate, one-time location when you actively use "Nearby Shops", and your precise spot only when you tap "Find us" or "I'm here" on a trip), payment card or bank details, or anyone else's phone number besides the one you explicitly type in or pick to invite.</p>
 
 <h2>2. Family Steps</h2>
 <p>Family Steps is optional and off until you turn it on. On Android, HomLyst reads your phone's built-in step counter only after you allow the "Physical activity" permission. HomLyst does not use Health Connect.</p>
@@ -117,7 +119,7 @@
 <ul>
 <li><strong>Access</strong> — ask what we hold about your device/phone/name (contact us; no automated export tool yet).</li>
 <li><strong>Correction</strong> — change your name/phone/language any time in Settings.</li>
-<li><strong>Erasure</strong> — request deletion of your device's server-side record at any time via Settings → "Delete my data" in the app, or by contacting us directly. This erases your name, phone number, push registration, shared daily steps and moods from our servers, and clears your cart and history on that device; content you've already shared in a Family Space, Event, or Trip Chat may still be visible to other members there.</li>
+<li><strong>Erasure</strong> — request deletion of your device's server-side record at any time via Settings → "Delete my data" in the app, or by contacting us directly. This erases your name, phone number, push registration, shared daily steps, moods and trip locations from our servers, and clears your cart and history on that device; content you've already shared in a Family Space, Event, or Trip Chat may still be visible to other members there.</li>
 <li><strong>Withdraw consent</strong> — simply don't fill in a phone number/name if you don't want to use the sharing feature; the rest of the app works fully offline without it.</li>
 </ul>
 
