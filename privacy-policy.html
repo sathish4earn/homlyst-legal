@@ -45,7 +45,7 @@
 <body>
 
 <h1>HomLyst Privacy Notice</h1>
-<p><em>See also: <a href="terms-of-service.html">HomLyst Terms of Service</a> · Last updated: 25 December 2026</em></p>
+<p><em>See also: <a href="terms-of-service.html">HomLyst Terms of Service</a> · Last updated: 27 December 2026</em></p>
 
 <h2>1. What we collect, and why</h2>
 <table>
@@ -66,6 +66,9 @@
 <tr><td>Country/catalog and language choice</td><td>Shows you the right grocery categories and translations</td><td>On your device; sent to our server only to fetch the matching catalog</td></tr>
 <tr><td>Daily step count (optional, Family Steps — Android, from your phone's step counter)</td><td>Shows you your daily steps and, only if you turn on sharing, lets the members of the Family Space you choose see your daily total, cheer you on and walk toward a shared family goal</td><td>Counted on your device by your phone's step counter. Sent to our server <strong>only while you share</strong> with at least one Family Space; deleted when you stop sharing (see §2)</td></tr>
 <tr><td>Today's mood and an optional short note (optional, Family Mood)</td><td>Lets your family see how you're feeling today and send a hug or help (for example, fruit on the shopping list if you're unwell)</td><td>Our server, visible only to members of your Family Spaces; kept for 30 days</td></tr>
+<tr><td>Birthday and favourite colour (optional, Family Calendar): day and month, and the year only if you add it</td><td>Reminds your family of your birthday, shows them your age if you added the year, and shows the app in your favourite colour on the day</td><td>Our server, visible to members of all your Family Spaces. You can change or remove it at any time</td></tr>
+<tr><td>Appointments you add (optional, Family Calendar)</td><td>Shows the appointment to your family and reminds them</td><td>Our server, visible to members of that Family Space. An appointment marked "Only me" is shown only to you</td></tr>
+<tr><td>Birthday gifts you wrap for a family member (optional): a message, a photo, a coupon or gift code</td><td>Gives the person a surprise on their birthday</td><td>Our server, encrypted; the photo is in our photo storage. The person can open it only from their birthday on. Before that, your family sees only that there is a gift, not what is inside. Please do not put card numbers, PINs or passwords in a gift</td></tr>
 <tr><td>Text you type for AI features (a dish, occasion or recipe name for the AI Shopping List or Recipes)</td><td>Builds a shopping list or recipe for you</td><td>Sent to our server and to Google Gemini to generate the result. Results are saved without any personal data and reused for other people who ask for the same thing</td></tr>
 <tr><td>Subscription purchase record (only if you buy Premium)</td><td>Unlocks Premium on your device, and on your family's devices if you buy the Family plan</td><td>The App Store (iPhone) or Google Play (Android) handles the payment. We receive a signed purchase record from Apple or Google, never your card or bank details, and store its status on our server</td></tr>
 <tr><td>Advertising data (Google AdMob)</td><td>Shows ads that support free use of the app</td><td>Google, per <a href="https://policies.google.com/technologies/ads">Google's own ad privacy disclosures</a> — HomLyst does not receive or store this data itself</td></tr>
@@ -98,9 +101,9 @@
 <tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr>
 <tr><td>Google Firebase Cloud Messaging</td><td>Push notifications on Android</td><td>Push token</td></tr>
 <tr><td>Apple Push Notification service</td><td>Push notifications on iOS</td><td>Push token</td></tr>
-<tr><td>Supabase (PostgreSQL, hosted in the ap-southeast-1/Singapore region)</td><td>Database storage</td><td>Scrambled phone number, display name, device ID, push token, shared list content, shared daily steps (Family Steps), today's mood (Family Mood), subscription status</td></tr>
+<tr><td>Supabase (PostgreSQL, hosted in the ap-southeast-1/Singapore region)</td><td>Database storage</td><td>Scrambled phone number, display name, device ID, push token, shared list content, shared daily steps (Family Steps), today's mood (Family Mood), birthdays, appointments and encrypted birthday gifts (Family Calendar), subscription status</td></tr>
 <tr><td>Railway</td><td>Backend server hosting</td><td>Same as above, in transit</td></tr>
-<tr><td>Cloudflare R2</td><td>Photo storage</td><td>Photos you add (profile, Family Space, chat, Moments, To Buy, Recipe Book, shop bills you share)</td></tr>
+<tr><td>Cloudflare R2</td><td>Photo storage</td><td>Photos you add (profile, Family Space, chat, Moments, To Buy, Recipe Book, shop bills you share, birthday gifts)</td></tr>
 <tr><td>Google Gemini API</td><td>AI shopping lists and recipes</td><td>The dish or occasion text you type; no name, phone number or device ID</td></tr>
 <tr><td>Apple App Store / Google Play Billing</td><td>Subscription payments</td><td>Payment details stay with Apple or Google; we receive only a signed purchase record</td></tr>
 <tr><td>Google AdMob</td><td>Advertising</td><td>Advertising identifiers, per Google's own policies</td></tr>
@@ -116,6 +119,8 @@
 <li><strong>Device registration</strong> (push token, scrambled phone, display name): automatically deleted if the app hasn't been opened in 12 months. Reopening the app afterward simply re-registers it.</li>
 <li><strong>Daily steps (Family Steps)</strong>: kept only while you share them with at least one Family Space; deleted when you stop sharing or delete your data.</li>
 <li><strong>Mood (Family Mood)</strong>: automatically deleted after 30 days.</li>
+<li><strong>Birthday and favourite colour</strong>: kept until you remove them, delete your data, or your device registration is deleted.</li>
+<li><strong>Appointments and birthday gifts</strong>: deleted about one year after the appointment or birthday, or earlier if they are removed. "Delete my data" deletes your birthday, your "Only me" appointments, and the gifts you gave or received; appointments you shared with your family stay visible to them.</li>
 <li><strong>Photos of shop bills</strong> shared with the person who sent the list or with your family: deleted after one year, or earlier if you remove the photo or delete your data.</li>
 <li><strong>Shopping list content</strong>: stays on your device under your control (History screen) until you delete it yourself; we don't have a copy unless you actively share it.</li>
 </ul>
@@ -124,7 +129,7 @@
 <ul>
 <li><strong>Access</strong> — ask what we hold about your device/phone/name (contact us; no automated export tool yet).</li>
 <li><strong>Correction</strong> — change your name/phone/language any time in Settings.</li>
-<li><strong>Erasure</strong> — request deletion of your device's server-side record at any time via Settings → "Delete my data" in the app, or by contacting us directly. This erases your name, phone number, push registration, shared daily steps and moods from our servers, and clears your cart and history on that device; content you've already shared in a Family Space, Event, or Trip Chat may still be visible to other members there.</li>
+<li><strong>Erasure</strong> — request deletion of your device's server-side record at any time via Settings → "Delete my data" in the app, or by contacting us directly. This erases your name, phone number, push registration, shared daily steps, moods, birthday and birthday gifts from our servers, and clears your cart and history on that device; content you've already shared in a Family Space, Event, or Trip Chat may still be visible to other members there.</li>
 <li><strong>Withdraw consent</strong> — simply don't fill in a phone number/name if you don't want to use the sharing feature; the rest of the app works fully offline without it.</li>
 </ul>
 
